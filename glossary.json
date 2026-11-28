@@ -1205,5 +1205,20 @@
    "برج الحمراء"
   ],
   "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Gap",
+   "GAP"
+  ],
+  "ar": [
+   "Gap"
+  ],
+  "ar_ok": [
+   "GAP",
+   "جاب"
+  ],
+  "ar_ambiguous": true,
+  "case": true
  }
 ]
