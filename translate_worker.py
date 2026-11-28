@@ -451,7 +451,9 @@ def load_glossary(path):
             en_map.setdefault(_norm_en(v), _norm_ar(ar[0]))
             en_idx.setdefault(_norm_en(v), k)
             if cs:
-                en_cs.setdefault(_norm_en(v), " ".join(v.split()))
+                forms = en_cs.setdefault(_norm_en(v), [])
+                if " ".join(v.split()) not in forms:
+                    forms.append(" ".join(v.split()))
         if not amb:  # an ordinary Arabic word is only replaced English -> Arabic
             for v in ar:
                 ws = set(_ar_variants(v))
@@ -466,9 +468,11 @@ def load_glossary(path):
     GLOSS["idx"] = {"en": en_idx, "ar": (ar_idx, ll_idx)}
     if en_map:
         def en_pat(k):
-            words = en_cs.get(k, k).split(" ")
-            pat = r"[\s\-]+".join(re.escape(w) for w in words)
-            return "(?-i:" + pat + ")" if k in en_cs else pat
+            def one(form):
+                return r"[\s\-]+".join(re.escape(w) for w in form.split(" "))
+            if k in en_cs:  # every exact form, matched with its own capitals
+                return "(?-i:" + "|".join(one(f) for f in en_cs[k]) + ")"
+            return one(k)
         alt = "|".join(sorted((en_pat(k) for k in en_map), key=len, reverse=True))
         GLOSS["en"] = (re.compile(r"(?<![A-Za-z0-9])(?:" + alt + r")(?![A-Za-z0-9])", re.I), en_map)
     if ar_map:
