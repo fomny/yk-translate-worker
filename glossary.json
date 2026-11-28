@@ -1,99 +1,1205 @@
 [
-  {"en": ["Kuwait City", "Kuwait Capital City"], "ar": ["مدينة الكويت"], "ar_ok": ["مدينة الكويت", "العاصمة"], "ar_ambiguous": false},
-  {"en": ["Kuwait"], "ar": ["الكويت"], "ar_ambiguous": false},
-  {"en": ["KNET", "K-Net"], "en_ok": ["K-Net", "Knet"], "ar": ["كي نت", "كينت", "الكي نت", "الكينت"], "ar_ambiguous": false},
-  {"en": ["Al Asimah", "Asimah"], "ar": ["العاصمة"], "ar_ambiguous": true},
-  {"en": ["Hawally", "Hawalli"], "ar": ["حولي"], "ar_ambiguous": false},
-  {"en": ["Farwaniya", "Farwaniyah", "Al Farwaniya", "Al Farwaniyah"], "ar": ["الفروانية"], "ar_ambiguous": false},
-  {"en": ["Jahra", "Al Jahra", "Jahraa", "Jahra'a"], "ar": ["الجهراء"], "ar_ambiguous": false},
-  {"en": ["Ahmadi", "Al Ahmadi"], "ar": ["الأحمدي", "الاحمدي"], "ar_ambiguous": false},
-  {"en": ["Mubarak Al-Kabeer", "Mubarak Al Kabeer", "Mubarak Al-Kabir", "Mubarak Al Kabir"], "ar": ["مبارك الكبير"], "ar_ambiguous": false},
-  {"en": ["Salmiya", "Salmiyah", "Al Salmiya", "Al Salmiyah"], "ar": ["السالمية"], "ar_ambiguous": false},
-  {"en": ["Fahaheel", "Fahahil", "Al Fahaheel"], "ar": ["الفحيحيل"], "ar_ambiguous": false},
-  {"en": ["Mangaf", "Al Mangaf"], "ar": ["المنقف"], "ar_ambiguous": false},
-  {"en": ["Mahboula", "Mahbula", "Al Mahboula"], "ar": ["المهبولة"], "ar_ambiguous": false},
-  {"en": ["Fintas", "Al Fintas"], "ar": ["الفنطاس"], "ar_ambiguous": false},
-  {"en": ["Abu Halifa", "Abu Halifah"], "ar": ["أبو حليفة", "ابو حليفة"], "ar_ambiguous": false},
-  {"en": ["Jabriya", "Jabriyah", "Al Jabriya"], "ar": ["الجابرية"], "ar_ambiguous": false},
-  {"en": ["Salwa"], "ar": ["سلوى"], "ar_ambiguous": true},
-  {"en": ["Rumaithiya", "Rumaithiyah", "Rumaythiya"], "ar": ["الرميثية"], "ar_ambiguous": false},
-  {"en": ["Bayan"], "ar": ["بيان"], "ar_ambiguous": true},
-  {"en": ["Mishref", "Mushrif"], "ar": ["مشرف"], "ar_ambiguous": true},
-  {"en": ["Khaitan", "Khaytan"], "ar": ["خيطان"], "ar_ambiguous": false},
-  {"en": ["Jleeb Al-Shuyoukh", "Jleeb Al Shuyoukh", "Jleeb Alshuyoukh", "Jleeb"], "ar": ["جليب الشيوخ"], "ar_ambiguous": false},
-  {"en": ["Shuwaikh", "Al Shuwaikh"], "ar": ["الشويخ"], "ar_ambiguous": false},
-  {"en": ["Sharq", "Al Sharq"], "ar": ["شرق"], "ar_ambiguous": true},
-  {"en": ["Mirqab", "Al Mirqab", "Murqab"], "ar": ["المرقاب"], "ar_ambiguous": false},
-  {"en": ["Qibla", "Qiblah", "Al Qibla"], "ar": ["القبلة"], "ar_ambiguous": true},
-  {"en": ["Dasman"], "ar": ["دسمان"], "ar_ambiguous": false},
-  {"en": ["Shaab", "Al Shaab"], "ar": ["الشعب"], "ar_ambiguous": true},
-  {"en": ["Bneid Al-Gar", "Bneid Al Gar", "Bneid Al-Qar", "Bneid Al Qar", "Bnaid Al Qar"], "ar": ["بنيد القار"], "ar_ambiguous": false},
-  {"en": ["Kaifan"], "ar": ["كيفان"], "ar_ambiguous": false},
-  {"en": ["Adailiya", "Adailiyah", "Al Adailiya"], "ar": ["العديلية"], "ar_ambiguous": false},
-  {"en": ["Khaldiya", "Khaldiyah", "Al Khaldiya"], "ar": ["الخالدية"], "ar_ambiguous": false},
-  {"en": ["Yarmouk", "Yarmook"], "ar": ["اليرموك"], "ar_ambiguous": false},
-  {"en": ["Surra"], "ar": ["السرة"], "ar_ambiguous": true},
-  {"en": ["Qortuba", "Qurtuba"], "ar": ["قرطبة"], "ar_ambiguous": false},
-  {"en": ["Rawda", "Rawdah", "Al Rawda"], "ar": ["الروضة"], "ar_ambiguous": true},
-  {"en": ["Nuzha", "Nuzhah", "Al Nuzha"], "ar": ["النزهة"], "ar_ambiguous": true},
-  {"en": ["Faiha", "Faiha'a", "Al Faiha"], "ar": ["الفيحاء"], "ar_ambiguous": true},
-  {"en": ["Qadsiya", "Qadsiyah", "Qadisiya", "Al Qadsiya"], "ar": ["القادسية"], "ar_ambiguous": false},
-  {"en": ["Mansouriya", "Mansouriyah", "Mansoriya", "Al Mansouriya"], "ar": ["المنصورية"], "ar_ambiguous": false},
-  {"en": ["Dasma", "Al Dasma"], "ar": ["الدسمة"], "ar_ambiguous": false},
-  {"en": ["Daiya", "Daiyah", "Al Daiya"], "ar": ["الدعية"], "ar_ambiguous": false},
-  {"en": ["Sabah Al-Salem", "Sabah Al Salem"], "ar": ["صباح السالم"], "ar_ambiguous": false},
-  {"en": ["Egaila", "Eqaila", "Egeila", "Al Egaila"], "ar": ["العقيلة"], "ar_ambiguous": false},
-  {"en": ["Sabahiya", "Sabahiyah", "Al Sabahiya"], "ar": ["الصباحية"], "ar_ambiguous": false},
-  {"en": ["Riqqa", "Riqqah", "Al Riqqa", "Rigga"], "ar": ["الرقة"], "ar_ambiguous": true},
-  {"en": ["Hadiya", "Hadiyah"], "ar": ["هدية"], "ar_ambiguous": true},
-  {"en": ["Wafra", "Al Wafra"], "ar": ["الوفرة"], "ar_ambiguous": false},
-  {"en": ["Khiran", "Al Khiran"], "ar": ["الخيران"], "ar_ambiguous": false},
-  {"en": ["Sulaibikhat", "Sulaibkhat", "Al Sulaibikhat"], "ar": ["الصليبيخات"], "ar_ambiguous": false},
-  {"en": ["Andalus", "Andalous", "Al Andalus"], "ar": ["الأندلس", "الاندلس"], "ar_ambiguous": true},
-  {"en": ["Ardiya", "Ardiyah", "Al Ardiya"], "ar": ["العارضية"], "ar_ambiguous": false},
-  {"en": ["Riggae", "Riggai", "Al Riggae"], "ar": ["الرقعي"], "ar_ambiguous": false},
-  {"en": ["Omariya", "Omariyah", "Al Omariya"], "ar": ["العمرية"], "ar_ambiguous": false},
-  {"en": ["Rabiya", "Rabiyah", "Al Rabiya"], "ar": ["الرابية"], "ar_ambiguous": true},
-  {"en": ["Salhiya", "Salhiyah", "Al Salhiya"], "ar": ["الصالحية"], "ar_ambiguous": false},
-  {"en": ["Messila", "Mesila", "Al Messila"], "ar": ["المسيلة"], "ar_ambiguous": false},
-  {"en": ["Abu Fatira", "Abu Fatera", "Abu Ftaira"], "ar": ["أبو فطيرة", "ابو فطيرة"], "ar_ambiguous": false},
-  {"en": ["Adan", "Al Adan"], "ar": ["العدان"], "ar_ambiguous": true},
-  {"en": ["Qurain", "Al Qurain"], "ar": ["القرين"], "ar_ambiguous": true},
-  {"en": ["Qusour", "Al Qusour"], "ar": ["القصور"], "ar_ambiguous": true},
-  {"en": ["Sabah Al-Ahmad", "Sabah Al Ahmad"], "ar": ["صباح الأحمد", "صباح الاحمد"], "ar_ambiguous": false},
-  {"en": ["Zahra", "Al Zahra"], "ar": ["الزهراء"], "ar_ambiguous": true},
-  {"en": ["Shuhada", "Al Shuhada"], "ar": ["الشهداء"], "ar_ambiguous": true},
-  {"en": ["Hitteen", "Hiteen", "Hittin"], "ar": ["حطين"], "ar_ambiguous": false},
-  {"en": ["Salam", "Al Salam"], "ar": ["السلام"], "ar_ambiguous": true},
-  {"en": ["Siddeeq", "Siddiq", "Al Siddeeq"], "ar": ["الصديق"], "ar_ambiguous": true},
-  {"en": ["Jaber Al-Ahmad", "Jaber Al Ahmad"], "ar": ["جابر الأحمد", "جابر الاحمد"], "ar_ambiguous": false},
-  {"en": ["Saad Al-Abdullah", "Saad Al Abdullah"], "ar": ["سعد العبدالله", "سعد العبد الله"], "ar_ambiguous": false},
-  {"en": ["Kabd", "Al Kabd"], "ar": ["الكبد"], "ar_ambiguous": true},
-  {"en": ["Abdali", "Abdally", "Al Abdali"], "ar": ["العبدلي"], "ar_ambiguous": false},
-  {"en": ["Sulaibiya", "Sulaibiyah", "Al Sulaibiya"], "ar": ["الصليبية"], "ar_ambiguous": false},
-  {"en": ["Mubarakiya", "Mubarakiyah", "Al Mubarakiya"], "ar": ["المباركية"], "ar_ambiguous": false},
-  {"en": ["KWD", "KD", "K.D."], "ar": ["دينار كويتي"], "ar_ok": ["دينار", "د.ك"], "ar_ambiguous": true},
-  {"en": ["sqm", "sq m", "sq.m"], "ar": ["متر مربع"], "ar_ok": ["م2", "م²", "متر مربع", "مترًا مربعًا", "متراً مربعاً"], "ar_ambiguous": true},
-  {"en": ["A/C"], "ar": ["تكييف"], "ar_ok": ["تكييف", "مكيف", "مكيّف"], "ar_ambiguous": true},
-  {"en": ["Nissan Patrol"], "ar": ["نيسان باترول"], "ar_ok": ["نيسان باترول", "نيسان باترول"], "ar_ambiguous": false},
-  {"en": ["Toyota Land Cruiser", "Toyota Landcruiser"], "ar": ["تويوتا لاند كروزر"], "ar_ok": ["تويوتا لاندكروزر", "تويوتا لاند كروز"], "ar_ambiguous": false},
-  {"en": ["Land Cruiser", "Landcruiser"], "ar": ["لاند كروزر"], "ar_ok": ["لاندكروزر", "لاند كروز"], "ar_ambiguous": false},
-  {"en": ["Toyota Prado"], "ar": ["تويوتا برادو"], "ar_ok": ["تويوتا بارادو"], "ar_ambiguous": false},
-  {"en": ["Prado"], "ar": ["برادو"], "ar_ok": ["بارادو"], "ar_ambiguous": false},
-  {"en": ["Lexus"], "ar": ["لكزس"], "ar_ok": ["ليكسس"], "ar_ambiguous": false},
-  {"en": ["Chevrolet Tahoe"], "ar": ["شيفروليه تاهو"], "ar_ok": ["شيفرولية تاهو", "شفروليه تاهو", "شيفرولت تاهو"], "ar_ambiguous": false},
-  {"en": ["GMC Yukon"], "ar": ["جي إم سي يوكن", "جمس يوكن"], "ar_ok": ["جي ام سي يوكن", "جي إم سي يوكون"], "ar_ambiguous": false},
-  {"en": ["Mitsubishi Pajero"], "ar": ["ميتسوبيشي باجيرو"], "ar_ok": ["ميتسوبشي باجيرو"], "ar_ambiguous": false},
-  {"en": ["Samsung"], "ar": ["سامسونج", "سامسونغ"], "ar_ambiguous": false},
-  {"en": ["iPhone"], "ar": ["آيفون"], "ar_ok": ["ايفون", "أيفون", "آي فون"], "ar_ambiguous": false},
-  {"en": ["dental clinic", "dental clinics"], "ar": ["عيادة أسنان"], "ar_ok": ["عيادة الأسنان", "عيادات أسنان", "عيادة طب الأسنان"], "ar_ambiguous": false},
-  {"en": ["car wash"], "ar": ["مغسلة سيارات"], "ar_ok": ["مغسلة السيارات", "مغسلة للسيارات", "غسيل سيارات", "غسيل السيارات"], "ar_ambiguous": false},
-  {"en": ["beauty salon", "beauty salons"], "ar": ["صالون تجميل"], "ar_ok": ["صالون التجميل", "صالون نسائي", "مركز تجميل"], "ar_ambiguous": false},
-  {"en": ["real estate office", "real estate agency"], "ar": ["مكتب عقاري"], "ar_ok": ["المكتب العقاري", "مكتب عقارات", "مكتب عقاري"], "ar_ambiguous": false},
-  {"en": ["spare parts"], "ar": ["قطع غيار"], "ar_ok": ["قطع الغيار"], "ar_ambiguous": false},
-  {"en": ["laundry"], "ar": ["مصبغة", "مغسلة ملابس"], "ar_ok": ["مغسلة", "المصبغة", "مغسلة الملابس"], "ar_ambiguous": false},
-  {"en": ["barber shop", "barbershop"], "ar": ["صالون حلاقة"], "ar_ok": ["صالون الحلاقة", "محل حلاقة", "حلاق"], "ar_ambiguous": false},
-  {"en": ["gym"], "ar": ["نادي رياضي", "جيم"], "ar_ok": ["النادي الرياضي", "نادي لياقة", "صالة رياضية"], "ar_ambiguous": false},
-  {"en": ["nursery"], "ar": ["حضانة"], "ar_ok": ["الحضانة", "حضانة أطفال"], "ar_ambiguous": true},
-  {"en": ["cafe", "café", "coffee shop"], "ar": ["مقهى", "كافيه", "كوفي شوب"], "ar_ok": ["المقهى", "كافي"], "ar_ambiguous": false}
+ {
+  "en": [
+   "Kuwait City",
+   "Kuwait Capital City"
+  ],
+  "ar": [
+   "مدينة الكويت"
+  ],
+  "ar_ok": [
+   "مدينة الكويت",
+   "العاصمة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Kuwait"
+  ],
+  "ar": [
+   "الكويت"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "KNET",
+   "K-Net"
+  ],
+  "en_ok": [
+   "K-Net",
+   "Knet"
+  ],
+  "ar": [
+   "كي نت",
+   "كينت",
+   "الكي نت",
+   "الكينت"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Al Asimah",
+   "Asimah"
+  ],
+  "ar": [
+   "العاصمة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Hawally",
+   "Hawalli"
+  ],
+  "ar": [
+   "حولي"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Farwaniya",
+   "Farwaniyah",
+   "Al Farwaniya",
+   "Al Farwaniyah"
+  ],
+  "ar": [
+   "الفروانية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Jahra",
+   "Al Jahra",
+   "Jahraa",
+   "Jahra'a"
+  ],
+  "ar": [
+   "الجهراء"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Ahmadi",
+   "Al Ahmadi"
+  ],
+  "ar": [
+   "الأحمدي",
+   "الاحمدي"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mubarak Al-Kabeer",
+   "Mubarak Al Kabeer",
+   "Mubarak Al-Kabir",
+   "Mubarak Al Kabir"
+  ],
+  "ar": [
+   "مبارك الكبير"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Salmiya",
+   "Salmiyah",
+   "Al Salmiya",
+   "Al Salmiyah"
+  ],
+  "ar": [
+   "السالمية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Fahaheel",
+   "Fahahil",
+   "Al Fahaheel"
+  ],
+  "ar": [
+   "الفحيحيل"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mangaf",
+   "Al Mangaf"
+  ],
+  "ar": [
+   "المنقف"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mahboula",
+   "Mahbula",
+   "Al Mahboula"
+  ],
+  "ar": [
+   "المهبولة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Fintas",
+   "Al Fintas"
+  ],
+  "ar": [
+   "الفنطاس"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Abu Halifa",
+   "Abu Halifah"
+  ],
+  "ar": [
+   "أبو حليفة",
+   "ابو حليفة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Jabriya",
+   "Jabriyah",
+   "Al Jabriya"
+  ],
+  "ar": [
+   "الجابرية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Salwa"
+  ],
+  "ar": [
+   "سلوى"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Rumaithiya",
+   "Rumaithiyah",
+   "Rumaythiya"
+  ],
+  "ar": [
+   "الرميثية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Bayan"
+  ],
+  "ar": [
+   "بيان"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Mishref",
+   "Mushrif"
+  ],
+  "ar": [
+   "مشرف"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Khaitan",
+   "Khaytan"
+  ],
+  "ar": [
+   "خيطان"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Jleeb Al-Shuyoukh",
+   "Jleeb Al Shuyoukh",
+   "Jleeb Alshuyoukh",
+   "Jleeb"
+  ],
+  "ar": [
+   "جليب الشيوخ"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Shuwaikh",
+   "Al Shuwaikh"
+  ],
+  "ar": [
+   "الشويخ"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Sharq",
+   "Al Sharq"
+  ],
+  "ar": [
+   "شرق"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Mirqab",
+   "Al Mirqab",
+   "Murqab"
+  ],
+  "ar": [
+   "المرقاب"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Qibla",
+   "Qiblah",
+   "Al Qibla"
+  ],
+  "ar": [
+   "القبلة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Dasman"
+  ],
+  "ar": [
+   "دسمان"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Shaab",
+   "Al Shaab"
+  ],
+  "ar": [
+   "الشعب"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Bneid Al-Gar",
+   "Bneid Al Gar",
+   "Bneid Al-Qar",
+   "Bneid Al Qar",
+   "Bnaid Al Qar"
+  ],
+  "ar": [
+   "بنيد القار"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Kaifan"
+  ],
+  "ar": [
+   "كيفان"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Adailiya",
+   "Adailiyah",
+   "Al Adailiya"
+  ],
+  "ar": [
+   "العديلية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Khaldiya",
+   "Khaldiyah",
+   "Al Khaldiya"
+  ],
+  "ar": [
+   "الخالدية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Yarmouk",
+   "Yarmook"
+  ],
+  "ar": [
+   "اليرموك"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Surra"
+  ],
+  "ar": [
+   "السرة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Qortuba",
+   "Qurtuba"
+  ],
+  "ar": [
+   "قرطبة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Rawda",
+   "Rawdah",
+   "Al Rawda"
+  ],
+  "ar": [
+   "الروضة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Nuzha",
+   "Nuzhah",
+   "Al Nuzha"
+  ],
+  "ar": [
+   "النزهة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Faiha",
+   "Faiha'a",
+   "Al Faiha"
+  ],
+  "ar": [
+   "الفيحاء"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Qadsiya",
+   "Qadsiyah",
+   "Qadisiya",
+   "Al Qadsiya"
+  ],
+  "ar": [
+   "القادسية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mansouriya",
+   "Mansouriyah",
+   "Mansoriya",
+   "Al Mansouriya"
+  ],
+  "ar": [
+   "المنصورية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Dasma",
+   "Al Dasma"
+  ],
+  "ar": [
+   "الدسمة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Daiya",
+   "Daiyah",
+   "Al Daiya"
+  ],
+  "ar": [
+   "الدعية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Sabah Al-Salem",
+   "Sabah Al Salem"
+  ],
+  "ar": [
+   "صباح السالم"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Egaila",
+   "Eqaila",
+   "Egeila",
+   "Al Egaila"
+  ],
+  "ar": [
+   "العقيلة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Sabahiya",
+   "Sabahiyah",
+   "Al Sabahiya"
+  ],
+  "ar": [
+   "الصباحية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Riqqa",
+   "Riqqah",
+   "Al Riqqa",
+   "Rigga"
+  ],
+  "ar": [
+   "الرقة"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Hadiya",
+   "Hadiyah"
+  ],
+  "ar": [
+   "هدية"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Wafra",
+   "Al Wafra"
+  ],
+  "ar": [
+   "الوفرة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Khiran",
+   "Al Khiran"
+  ],
+  "ar": [
+   "الخيران"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Sulaibikhat",
+   "Sulaibkhat",
+   "Al Sulaibikhat"
+  ],
+  "ar": [
+   "الصليبيخات"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Andalus",
+   "Andalous",
+   "Al Andalus"
+  ],
+  "ar": [
+   "الأندلس",
+   "الاندلس"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Ardiya",
+   "Ardiyah",
+   "Al Ardiya"
+  ],
+  "ar": [
+   "العارضية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Riggae",
+   "Riggai",
+   "Al Riggae"
+  ],
+  "ar": [
+   "الرقعي"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Omariya",
+   "Omariyah",
+   "Al Omariya"
+  ],
+  "ar": [
+   "العمرية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Rabiya",
+   "Rabiyah",
+   "Al Rabiya"
+  ],
+  "ar": [
+   "الرابية"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Salhiya",
+   "Salhiyah",
+   "Al Salhiya"
+  ],
+  "ar": [
+   "الصالحية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Messila",
+   "Mesila",
+   "Al Messila"
+  ],
+  "ar": [
+   "المسيلة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Abu Fatira",
+   "Abu Fatera",
+   "Abu Ftaira"
+  ],
+  "ar": [
+   "أبو فطيرة",
+   "ابو فطيرة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Adan",
+   "Al Adan"
+  ],
+  "ar": [
+   "العدان"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Qurain",
+   "Al Qurain"
+  ],
+  "ar": [
+   "القرين"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Qusour",
+   "Al Qusour"
+  ],
+  "ar": [
+   "القصور"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Sabah Al-Ahmad",
+   "Sabah Al Ahmad"
+  ],
+  "ar": [
+   "صباح الأحمد",
+   "صباح الاحمد"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Zahra",
+   "Al Zahra"
+  ],
+  "ar": [
+   "الزهراء"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Shuhada",
+   "Al Shuhada"
+  ],
+  "ar": [
+   "الشهداء"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Hitteen",
+   "Hiteen",
+   "Hittin"
+  ],
+  "ar": [
+   "حطين"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Salam",
+   "Al Salam"
+  ],
+  "ar": [
+   "السلام"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Siddeeq",
+   "Siddiq",
+   "Al Siddeeq"
+  ],
+  "ar": [
+   "الصديق"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Jaber Al-Ahmad",
+   "Jaber Al Ahmad"
+  ],
+  "ar": [
+   "جابر الأحمد",
+   "جابر الاحمد"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Saad Al-Abdullah",
+   "Saad Al Abdullah"
+  ],
+  "ar": [
+   "سعد العبدالله",
+   "سعد العبد الله"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Kabd",
+   "Al Kabd"
+  ],
+  "ar": [
+   "الكبد"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Abdali",
+   "Abdally",
+   "Al Abdali"
+  ],
+  "ar": [
+   "العبدلي"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Sulaibiya",
+   "Sulaibiyah",
+   "Al Sulaibiya"
+  ],
+  "ar": [
+   "الصليبية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mubarakiya",
+   "Mubarakiyah",
+   "Al Mubarakiya"
+  ],
+  "ar": [
+   "المباركية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "KWD",
+   "KD",
+   "K.D."
+  ],
+  "ar": [
+   "دينار كويتي"
+  ],
+  "ar_ok": [
+   "دينار",
+   "د.ك"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "sqm",
+   "sq m",
+   "sq.m"
+  ],
+  "ar": [
+   "متر مربع"
+  ],
+  "ar_ok": [
+   "م2",
+   "م²",
+   "متر مربع",
+   "مترًا مربعًا",
+   "متراً مربعاً"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "A/C"
+  ],
+  "ar": [
+   "تكييف"
+  ],
+  "ar_ok": [
+   "تكييف",
+   "مكيف",
+   "مكيّف"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "Nissan Patrol"
+  ],
+  "ar": [
+   "نيسان باترول"
+  ],
+  "ar_ok": [
+   "نيسان باترول",
+   "نيسان باترول"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Toyota Land Cruiser",
+   "Toyota Landcruiser"
+  ],
+  "ar": [
+   "تويوتا لاند كروزر"
+  ],
+  "ar_ok": [
+   "تويوتا لاندكروزر",
+   "تويوتا لاند كروز"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Land Cruiser",
+   "Landcruiser"
+  ],
+  "ar": [
+   "لاند كروزر"
+  ],
+  "ar_ok": [
+   "لاندكروزر",
+   "لاند كروز"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Toyota Prado"
+  ],
+  "ar": [
+   "تويوتا برادو"
+  ],
+  "ar_ok": [
+   "تويوتا بارادو"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Prado"
+  ],
+  "ar": [
+   "برادو"
+  ],
+  "ar_ok": [
+   "بارادو"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Lexus"
+  ],
+  "ar": [
+   "لكزس"
+  ],
+  "ar_ok": [
+   "ليكسس"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Chevrolet Tahoe"
+  ],
+  "ar": [
+   "شيفروليه تاهو"
+  ],
+  "ar_ok": [
+   "شيفرولية تاهو",
+   "شفروليه تاهو",
+   "شيفرولت تاهو"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "GMC Yukon"
+  ],
+  "ar": [
+   "جي إم سي يوكن",
+   "جمس يوكن"
+  ],
+  "ar_ok": [
+   "جي ام سي يوكن",
+   "جي إم سي يوكون"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Mitsubishi Pajero"
+  ],
+  "ar": [
+   "ميتسوبيشي باجيرو"
+  ],
+  "ar_ok": [
+   "ميتسوبشي باجيرو"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Samsung"
+  ],
+  "ar": [
+   "سامسونج",
+   "سامسونغ"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "iPhone"
+  ],
+  "ar": [
+   "آيفون"
+  ],
+  "ar_ok": [
+   "ايفون",
+   "أيفون",
+   "آي فون"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "dental clinic",
+   "dental clinics"
+  ],
+  "ar": [
+   "عيادة أسنان"
+  ],
+  "ar_ok": [
+   "عيادة الأسنان",
+   "عيادات أسنان",
+   "عيادة طب الأسنان"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "car wash"
+  ],
+  "ar": [
+   "مغسلة سيارات"
+  ],
+  "ar_ok": [
+   "مغسلة السيارات",
+   "مغسلة للسيارات",
+   "غسيل سيارات",
+   "غسيل السيارات"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "beauty salon",
+   "beauty salons"
+  ],
+  "ar": [
+   "صالون تجميل"
+  ],
+  "ar_ok": [
+   "صالون التجميل",
+   "صالون نسائي",
+   "مركز تجميل"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "real estate office",
+   "real estate agency"
+  ],
+  "ar": [
+   "مكتب عقاري"
+  ],
+  "ar_ok": [
+   "المكتب العقاري",
+   "مكتب عقارات",
+   "مكتب عقاري"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "spare parts"
+  ],
+  "ar": [
+   "قطع غيار"
+  ],
+  "ar_ok": [
+   "قطع الغيار"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "laundry"
+  ],
+  "ar": [
+   "مصبغة",
+   "مغسلة ملابس"
+  ],
+  "ar_ok": [
+   "مغسلة",
+   "المصبغة",
+   "مغسلة الملابس"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "barber shop",
+   "barbershop"
+  ],
+  "ar": [
+   "صالون حلاقة"
+  ],
+  "ar_ok": [
+   "صالون الحلاقة",
+   "محل حلاقة",
+   "حلاق"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "gym"
+  ],
+  "ar": [
+   "نادي رياضي",
+   "جيم"
+  ],
+  "ar_ok": [
+   "النادي الرياضي",
+   "نادي لياقة",
+   "صالة رياضية"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "nursery"
+  ],
+  "ar": [
+   "حضانة"
+  ],
+  "ar_ok": [
+   "الحضانة",
+   "حضانة أطفال"
+  ],
+  "ar_ambiguous": true
+ },
+ {
+  "en": [
+   "cafe",
+   "café",
+   "coffee shop"
+  ],
+  "ar": [
+   "مقهى",
+   "كافيه",
+   "كوفي شوب"
+  ],
+  "ar_ok": [
+   "المقهى",
+   "كافي"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "The Avenues",
+   "The Avenues Mall",
+   "Avenues Mall",
+   "Avenues"
+  ],
+  "ar": [
+   "الأفنيوز",
+   "مجمع الأفنيوز"
+  ],
+  "ar_ambiguous": false,
+  "case": true
+ },
+ {
+  "en": [
+   "360 Mall"
+  ],
+  "ar": [
+   "مول 360",
+   "360 مول"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Marina Mall"
+  ],
+  "ar": [
+   "مارينا مول",
+   "مجمع مارينا"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Al Kout Mall",
+   "Alkout Mall",
+   "Al Kout",
+   "Alkout"
+  ],
+  "ar": [
+   "الكوت مول",
+   "مجمع الكوت"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Assima Mall",
+   "Al Assima Mall"
+  ],
+  "ar": [
+   "العاصمة مول",
+   "مجمع العاصمة"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Souq Sharq",
+   "Souk Sharq"
+  ],
+  "ar": [
+   "سوق شرق"
+  ],
+  "ar_ambiguous": false
+ },
+ {
+  "en": [
+   "Al Hamra Tower",
+   "Hamra Tower"
+  ],
+  "ar": [
+   "برج الحمراء"
+  ],
+  "ar_ambiguous": false
+ }
 ]

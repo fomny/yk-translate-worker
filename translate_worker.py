@@ -430,12 +430,14 @@ def load_glossary(path):
         log(f"glossary not loaded ({type(e).__name__}); continuing without one")
         return 0
     en_map, ar_map, ll_map, n = {}, {}, {}, 0
+    en_cs = {}  # normalised key -> exact form, for case-sensitive entries
     entries, en_idx, ar_idx, ll_idx = [], {}, {}, {}
     for e in data:
         try:
             en = [str(x) for x in e["en"] if str(x).strip()]
             ar = [str(x) for x in e["ar"] if str(x).strip()]
             amb = bool(e.get("ar_ambiguous", False))
+            cs = bool(e.get("case", False))  # English forms match with their exact capitals ("Avenues" the mall, not "avenues")
             en_ok = [str(x) for x in e.get("en_ok", []) if str(x).strip()]
             ar_ok = [str(x) for x in e.get("ar_ok", []) if str(x).strip()]
         except (TypeError, KeyError, AttributeError):
@@ -448,6 +450,8 @@ def load_glossary(path):
         for v in en:
             en_map.setdefault(_norm_en(v), _norm_ar(ar[0]))
             en_idx.setdefault(_norm_en(v), k)
+            if cs:
+                en_cs.setdefault(_norm_en(v), " ".join(v.split()))
         if not amb:  # an ordinary Arabic word is only replaced English -> Arabic
             for v in ar:
                 ws = set(_ar_variants(v))
@@ -461,8 +465,11 @@ def load_glossary(path):
     GLOSS["entries"] = entries
     GLOSS["idx"] = {"en": en_idx, "ar": (ar_idx, ll_idx)}
     if en_map:
-        alt = "|".join(sorted((r"[\s\-]+".join(re.escape(w) for w in k.split(" ")) for k in en_map),
-                              key=len, reverse=True))
+        def en_pat(k):
+            words = en_cs.get(k, k).split(" ")
+            pat = r"[\s\-]+".join(re.escape(w) for w in words)
+            return "(?-i:" + pat + ")" if k in en_cs else pat
+        alt = "|".join(sorted((en_pat(k) for k in en_map), key=len, reverse=True))
         GLOSS["en"] = (re.compile(r"(?<![A-Za-z0-9])(?:" + alt + r")(?![A-Za-z0-9])", re.I), en_map)
     if ar_map:
         def alt_ar(keys):
